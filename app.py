@@ -16,7 +16,7 @@ st.title("AI Text Cleanup & Structuring Workflow")
 st.caption("Turn unstructured notes, emails, and messages into clean, actionable data.")
 
 api_key = os.getenv("GEMINI_API_KEY", "").strip()
-model_name = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
 with st.sidebar:
     st.header("Workflow settings")
