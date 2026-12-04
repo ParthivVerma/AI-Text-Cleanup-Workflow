@@ -1,0 +1,3 @@
+hi team, the client says the dashboard is loading very slowly since monday.
+Need someone from backend to check the API today. Priya will share the error logs
+by 4 pm. This is urgent because the demo is tomorrow. Also update the client once fixed.
